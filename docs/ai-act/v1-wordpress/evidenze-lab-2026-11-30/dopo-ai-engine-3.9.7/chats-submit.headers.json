@@ -1,0 +1,17 @@
+{
+  "x-robots-tag": "noindex",
+  "link": "<http://127.0.0.1:8099/wp-json/>; rel=\"https://api.w.org/\"",
+  "access-control-expose-headers": "X-WP-Total, X-WP-TotalPages, Link",
+  "cache-control": "no-cache",
+  "x-accel-buffering": "no",
+  "x-ai-disclosure": "s2c-ai-disclosure/1",
+  "connection": "close",
+  "x-content-type-options": "nosniff",
+  "x-wp-nonce": "[oscurato]",
+  "date": "Mon, 30 Nov 2026 17:26:27 GMT",
+  "content-type": "text/event-stream;charset=UTF-8",
+  "host": "127.0.0.1:8099",
+  "x-powered-by": "PHP/8.3.6",
+  "x-ai-generated": "true",
+  "access-control-allow-headers": "Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type"
+}

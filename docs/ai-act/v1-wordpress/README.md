@@ -62,6 +62,16 @@ Installato su step2connect.it il **30/11/2026** da Antonio (WPCode). Verifica ma
 
 - Il testo copiato e incollato fuori dalla chat perde la marcatura. Questo è inevitabile per il testo semplice; l'avviso visibile resta.
 - Anche il messaggio di benvenuto riceve `data-ai-generated` nel DOM: è un comportamento voluto e conservativo.
-- Gli hook sono verificati su AI Engine **3.8.6**. Se il plugin viene aggiornato (è disponibile la 3.9.7), rilancia il test.
+- Gli hook sono verificati su AI Engine **3.8.6** e **3.9.7** (30/11/2026, T1–T6 PASS; evidenze in `evidenze-lab-2026-11-30/dopo-ai-engine-3.9.7/`). Per le versioni successive alla 3.9.7 vale la procedura qui sotto.
+
+### Procedura per gli aggiornamenti di AI Engine
+
+1. In Bacheca → Plugin, tieni **disattivati gli aggiornamenti automatici** di AI Engine.
+2. Prima di aggiornare a una versione successiva alla 3.9.7, chiedi di rilanciare `test-ai-act-marking.cjs` in laboratorio sulla nuova versione.
+3. Dopo l'aggiornamento in produzione, ripeti la verifica manuale (20 secondi):
+   - controlla che l'avviso sia visibile;
+   - fai una domanda di prova;
+   - nella console, `[...document.querySelectorAll('.mwai-reply.mwai-ai')].map(e => e.dataset.aiGenerated)` deve restituire solo `'true'`.
+4. Se la verifica fallisce, ripristina la versione precedente del plugin (ad esempio con WP Rollback) e segnalalo.
 - Il ruolo di *provider* o *deployer* va formalizzato per iscritto (Antonio con l'Avv. Nicosia).
 - Il bot LivePerson è escluso da questo intervento.
