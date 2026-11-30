@@ -1,0 +1,16 @@
+data: {"type":"live","data":"Risposta "}
+
+data: {"type":"live","data":"di "}
+
+data: {"type":"live","data":"prova "}
+
+data: {"type":"live","data":"generata "}
+
+data: {"type":"live","data":"dal "}
+
+data: {"type":"live","data":"finto "}
+
+data: {"type":"live","data":"modello. "}
+
+data: {"type":"end","data":"{\"success\":true,\"reply\":\"Risposta di prova generata dal finto modello.\",\"images\":null,\"actions\":[],\"shortcuts\":[],\"blocks\":[],\"usage\":{\"prompt_tokens\":5,\"completion_tokens\":8,\"total_tokens\":13,\"price\":null,\"queries\":1,\"accuracy\":\"tokens\"},\"responseId\":\"resp_lab1\",\"aiDisclosure\":{\"ai_generated\":true,\"schema\":\"s2c-ai-disclosure\\\/1\",\"generator\":\"Step2Connect Assistente Virtuale (WordPress AI Engine, OpenAI)\",\"model\":\"gpt-5.6-terra\",\"generated_at\":\"2026-11-30T16:59:16+00:00\",\"basis\":\"EU AI Act Art. 50(2)\"}}","aiDisclosure":{"ai_generated":true,"schema":"s2c-ai-disclosure\/1","generator":"Step2Connect Assistente Virtuale (WordPress AI Engine, OpenAI)","model":"gpt-5.6-terra","generated_at":"2026-11-30T16:59:16+00:00","basis":"EU AI Act Art. 50(2)"}}
+

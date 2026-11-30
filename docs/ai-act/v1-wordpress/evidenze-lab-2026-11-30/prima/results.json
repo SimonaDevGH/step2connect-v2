@@ -1,0 +1,49 @@
+[
+  {
+    "id": "T1",
+    "label": "Avviso AI visibile alla prima interazione",
+    "ok": false,
+    "detail": {
+      "startSentence": "Ciao! Come posso aiutarti?",
+      "textCompliance": ""
+    }
+  },
+  {
+    "id": "T2",
+    "label": "Header X-AI-Generated su chats/submit",
+    "ok": false
+  },
+  {
+    "id": "T3",
+    "label": "aiDisclosure nell'evento SSE end",
+    "ok": false
+  },
+  {
+    "id": "T4",
+    "label": "data-ai-generated su ogni risposta del bot nel DOM",
+    "ok": false,
+    "detail": [
+      {
+        "generated": null,
+        "schema": null,
+        "text": "Assistente Virtuale\nCiao! Come posso aiutarti?"
+      },
+      {
+        "generated": null,
+        "schema": null,
+        "text": "Assistente Virtuale\nRisposta di prova generata dal finto modello."
+      }
+    ]
+  },
+  {
+    "id": "T5",
+    "label": "aiDisclosure in discussions/get",
+    "ok": false,
+    "detail": "SALTATO: serve WP_USER (discussioni visibili solo al proprietario)"
+  },
+  {
+    "id": "T6",
+    "label": "aiDisclosure + header nella risposta non in streaming",
+    "ok": false
+  }
+]

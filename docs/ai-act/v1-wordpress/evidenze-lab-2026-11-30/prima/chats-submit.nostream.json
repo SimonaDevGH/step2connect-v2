@@ -1,0 +1,20 @@
+{
+  "header": null,
+  "json": {
+    "success": true,
+    "reply": "Risposta di prova generata dal finto modello.",
+    "images": null,
+    "actions": [],
+    "shortcuts": [],
+    "blocks": [],
+    "usage": {
+      "prompt_tokens": 5,
+      "completion_tokens": 8,
+      "total_tokens": 13,
+      "price": null,
+      "queries": 1,
+      "accuracy": "tokens"
+    },
+    "responseId": "resp_lab1"
+  }
+}

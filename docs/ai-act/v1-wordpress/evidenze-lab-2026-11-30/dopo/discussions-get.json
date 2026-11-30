@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "chat": {
+    "id": "9",
+    "userId": "1",
+    "ip": "127.0.0.1",
+    "title": null,
+    "messages": "[{\"role\":\"assistant\",\"content\":\"Ciao! Sono l'Assistente Virtuale di Step2Connect, un sistema di intelligenza artificiale: le mie risposte sono generate automaticamente. Come posso aiutarti?\",\"aiDisclosure\":{\"ai_generated\":true,\"schema\":\"s2c-ai-disclosure\\/1\",\"generator\":\"Step2Connect Assistente Virtuale (WordPress AI Engine, OpenAI)\",\"model\":null,\"generated_at\":\"2026-11-30T16:59:16+00:00\",\"basis\":\"EU AI Act Art. 50(2)\"}},{\"role\":\"user\",\"content\":\"Domanda di prova AI Act: come si rinnova un permesso di soggiorno?\",\"timestamp\":1796057956768},{\"role\":\"assistant\",\"content\":\"Risposta di prova generata dal finto modello.\",\"extra\":{\"embeddings\":null,\"toolCalls\":null,\"model\":\"gpt-5.6-terra\"},\"timestamp\":1796057956768,\"aiDisclosure\":{\"ai_generated\":true,\"schema\":\"s2c-ai-disclosure\\/1\",\"generator\":\"Step2Connect Assistente Virtuale (WordPress AI Engine, OpenAI)\",\"model\":\"gpt-5.6-terra\",\"generated_at\":\"2026-11-30T16:59:16+00:00\",\"basis\":\"EU AI Act Art. 50(2)\"}}]",
+    "extra": "{\"session\":\"7b6b77e95942e5ea9f12fc50890c454c\",\"model\":\"gpt-5.6-terra\",\"temperature\":0.8,\"previousResponseId\":\"resp_lab1\",\"previousResponseDate\":\"2026-11-30 16:59:16\"}",
+    "botId": "chatbot-0hb581",
+    "chatId": "asyxe7uncdf",
+    "threadId": null,
+    "storeId": null,
+    "created": "2026-11-30 16:59:16",
+    "updated": "2026-11-30 16:59:16",
+    "metadata_display": {
+      "start_date": "Just now",
+      "last_update": "Just now",
+      "message_count": 3
+    }
+  }
+}

@@ -1,0 +1,16 @@
+data: {"type":"live","data":"Risposta "}
+
+data: {"type":"live","data":"di "}
+
+data: {"type":"live","data":"prova "}
+
+data: {"type":"live","data":"generata "}
+
+data: {"type":"live","data":"dal "}
+
+data: {"type":"live","data":"finto "}
+
+data: {"type":"live","data":"modello. "}
+
+data: {"type":"end","data":"{\"success\":true,\"reply\":\"Risposta di prova generata dal finto modello.\",\"images\":null,\"actions\":[],\"shortcuts\":[],\"blocks\":[],\"usage\":{\"prompt_tokens\":5,\"completion_tokens\":8,\"total_tokens\":13,\"price\":null,\"queries\":1,\"accuracy\":\"tokens\"},\"responseId\":\"resp_lab1\"}"}
+
