@@ -50,6 +50,14 @@ BASE_URL=https://<sito> PAGE_PATH=/avvia-s2c/ WP_USER=<utente> WP_PASS=<password
 - Le evidenze vengono salvate in `./evidence-<timestamp>/`.
 - Se un test fallisce, il comando esce con codice 1.
 
+## Stato in produzione
+
+Installato su step2connect.it il **30/11/2026** da Antonio (WPCode). Verifica manuale fatta dall'utente B4T-Admin-S2C sulla pagina `/guida-per-salvare-il-sito/avvia-s2c/`:
+
+- **T1 – PASS.** Nel benvenuto compare la dichiarazione IA e sotto la chat c'è l'avviso fisso `textCompliance` (screenshot delle 18:20).
+- **T4 – PASS.** Dopo la domanda fittizia "Domanda di prova AI Act", la console restituisce `['true']`: l'unica risposta del bot presente nel DOM ha `data-ai-generated="true"`. Il benvenuto non compare come elemento `.mwai-reply` separato.
+- **T2, T3, T5, T6 – da eseguire.** Vanno verificati con il test automatico, quando sarà possibile lanciarlo contro la produzione.
+
 ## Limiti noti
 
 - Il testo copiato e incollato fuori dalla chat perde la marcatura. Questo è inevitabile per il testo semplice; l'avviso visibile resta.
