@@ -49,5 +49,9 @@ Proposta, come buona pratica:
 
 ## Aperti
 
-- Risposta di Simona alla bozza di Antonio del 01/12/2026 (3 precisazioni).
+- Risposta di Simona alla mail di Antonio del 01/12/2026 (3 precisazioni su Fincantieri).
 - Qualifica fornitore/utilizzatore da formalizzare (Annamaria Rognoni, DPO).
+- **Trenord e Amplifon** (bot LivePerson gestiti da B4Service), estensione della verifica chiesta nella stessa mail:
+  - Simona: bot e canali attivi, flussi con GenAI, testo del messaggio di benvenuto;
+  - Luca: impostazione dei contratti (nome del cliente o servizio nostro, chi gestisce configurazione e contenuti), da cui dipende il ruolo fornitore/utilizzatore.
+  - Nessuna modifica ai bot dei clienti e nessun contatto con i clienti finché il quadro non è completo.
