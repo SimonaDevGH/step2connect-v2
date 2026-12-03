@@ -54,7 +54,7 @@ Deciso:
 | Cliente | Esito | Fonte |
 |---|---|---|
 | Amplifon | non applicabile: l'account non usa funzioni di IA | Simona |
-| Trenord | da verificare | elenco completo atteso da Loris |
+| Trenord | da verificare | richiesta di Simona a Loris del 03/12/2026 ("#TRENORD -> AI Act: verifica del bot LivePerson"): bot in produzione, flussi con IA (KB o LLM generativa), testo dell'avviso |
 
 ## Aperti
 
